@@ -1,2 +1,19 @@
-# implement-a-interactive-chatbot-dashboar
-A interactive chatbot with a dashboard feature.
+# Implement A Interactive Chatbot Dashboard
+
+This repository contains an auto-generated Rust file for:
+
+- implement a interactive chatbot dashboard
+- **Language**: Rust
+
+## Description
+
+This file serves as a base implementation for the concept: *implement a interactive chatbot dashboard*.  
+It can be used for educational, prototyping, or inspiration purposes.
+
+## How to Use
+
+Clone the repo, open `9e60_implement_a_int.rs` and extend or run it according to your needs.
+
+---
+
+
